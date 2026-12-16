@@ -40,7 +40,7 @@ ABI and basic RTL verification.
 - Assembly instruction analysis
 - Icarus Verilog
 - PicoRV32 CPU simulation
-- 
+  
 ## Learning Outcomes
 
 - Understanding RISC-V ISA
