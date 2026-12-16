@@ -2,7 +2,7 @@
 
 ## Anurag Institute Chip Design Program
 
-**Participant:** B. Sangathram
+**Participant:** B. Sirivennela
 
 **Institution:** Anurag University
 
@@ -33,10 +33,6 @@ ABI and basic RTL verification.
 - Assembly instruction analysis
 - Integer number representation
 
-[View Day 1 Documentation](Day_1/README.md)
-
-![Day 1 Simulation](Day_1/screenshots/02_Spike_Simulation.png)
-
 ## Day 2 - ABI and RTL Verification
 
 - C and assembly integration
@@ -44,15 +40,7 @@ ABI and basic RTL verification.
 - Assembly instruction analysis
 - Icarus Verilog
 - PicoRV32 CPU simulation
-
-[View Day 2 Documentation](Day_2/README.md)
-
-![Day 2 Simulation](Day_2/screenshots/05_CPU_Verification.png)
-
-## Complete Workshop Report
-
-[Download Workshop Report](Documentation/RISC_V_Workshop_Report.pdf)
-
+- 
 ## Learning Outcomes
 
 - Understanding RISC-V ISA
